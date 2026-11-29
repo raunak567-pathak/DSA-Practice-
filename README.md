@@ -107,6 +107,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0645-set-mismatch](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0645-set-mismatch) |
 | [0654-maximum-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0654-maximum-binary-tree) |
 | [0658-find-k-closest-elements](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0658-find-k-closest-elements) |
+| [0661-image-smoother](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0661-image-smoother) |
 | [0665-non-decreasing-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0665-non-decreasing-array) |
 | [0682-baseball-game](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0682-baseball-game) |
 | [0692-top-k-frequent-words](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0692-top-k-frequent-words) |
@@ -1822,6 +1823,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0240-search-a-2d-matrix-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0240-search-a-2d-matrix-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0463-island-perimeter](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0463-island-perimeter) |
+| [0661-image-smoother](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0661-image-smoother) |
 | [0695-max-area-of-island](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0695-max-area-of-island) |
 | [0766-toeplitz-matrix](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0766-toeplitz-matrix) |
 | [0840-magic-squares-in-grid](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0840-magic-squares-in-grid) |
