@@ -548,6 +548,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0022-generate-parentheses](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0032-longest-valid-parentheses](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0032-longest-valid-parentheses) |
+| [0043-multiply-strings](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0043-multiply-strings) |
 | [0049-group-anagrams](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0067-add-binary) |
@@ -707,6 +708,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0012-integer-to-roman](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0029-divide-two-integers) |
+| [0043-multiply-strings](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0043-multiply-strings) |
 | [0048-rotate-image](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0066-plus-one) |
@@ -1643,6 +1645,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0412-fizz-buzz) |
