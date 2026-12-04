@@ -6,24 +6,24 @@ class Solution {
         for(int num : nums ){
 
             int d = 2 ;
-            int temp = num ;
+           // int temp = num ;
 
-            while(d * d <= temp ){
+            while(d * d <= num ){
 
-                if(temp % d == 0){
+                if(num % d == 0){
 
                     set.add(d) ;
 
-                    while(temp % d == 0){
+                    while(num % d == 0){
 
-                        temp /= d ;
+                        num /= d ;
                     }
                 }
                 d++;
             }
 
-            if(temp > 1 ){
-                set.add(temp);
+            if(num > 1 ){
+                set.add(num);
             }
         }
         return set.size() ;
