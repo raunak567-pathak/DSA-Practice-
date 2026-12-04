@@ -2,7 +2,7 @@ class Solution {
     public boolean checkDivisibility(int n) {
 
        int k = n ;
-       int sum = 0;
+       int sum = 0 ;
        int prod = 1 ;
 
        while(n > 0) {
