@@ -817,6 +817,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [2396-strictly-palindromic-number](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2396-strictly-palindromic-number) |
 | [2413-smallest-even-multiple](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2413-smallest-even-multiple) |
 | [2427-number-of-common-factors](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2427-number-of-common-factors) |
+| [2481-minimum-cuts-to-divide-a-circle](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 | [2485-find-the-pivot-integer](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2485-find-the-pivot-integer) |
 | [2549-count-distinct-numbers-on-board](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2549-count-distinct-numbers-on-board) |
 | [2652-sum-multiples](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2652-sum-multiples) |
@@ -2142,6 +2143,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0883-projection-area-of-3d-shapes](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0883-projection-area-of-3d-shapes) |
 | [0973-k-closest-points-to-origin](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0973-k-closest-points-to-origin) |
 | [1266-minimum-time-visiting-all-points](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1266-minimum-time-visiting-all-points) |
+| [2481-minimum-cuts-to-divide-a-circle](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
