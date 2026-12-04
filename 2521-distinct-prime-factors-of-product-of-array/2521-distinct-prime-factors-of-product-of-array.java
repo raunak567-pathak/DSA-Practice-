@@ -6,7 +6,7 @@ class Solution {
         for(int num : nums ){
 
             int d = 2 ;
-           // int temp = num ;
+           
 
             while(d * d <= num ){
 
