@@ -323,6 +323,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [3719-longest-balanced-subarray-i](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3719-longest-balanced-subarray-i) |
 | [3731-find-missing-elements](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3731-find-missing-elements) |
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3759-count-elements-with-at-least-k-greater-values) |
+| [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
 | [3804-number-of-centered-subarrays](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3804-number-of-centered-subarrays) |
 ## Hash Table
 |  |
@@ -1500,6 +1501,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 | [3731-find-missing-elements](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3731-find-missing-elements) |
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3759-count-elements-with-at-least-k-greater-values) |
+| [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
 ## Recursion
 |  |
 | ------- |
