@@ -2,8 +2,8 @@ class Solution {
     public double average(int[] salary) {
         
 
-        double min = salary[0] ;
         double max = salary[0] ;
+        double min = salary[0] ;
         double total = 0 ;
         int n = salary.length ;
 
