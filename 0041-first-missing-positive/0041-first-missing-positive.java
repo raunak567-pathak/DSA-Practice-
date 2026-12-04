@@ -1,14 +1,20 @@
 class Solution {
     public int firstMissingPositive(int[] nums) {
-     Set<Integer> set = new HashSet<>()   ;
-     for(int num : nums){
-        set.add(num);
-     }
+        
+        Arrays.sort(nums ) ;
 
-     int target = 1 ;
-     while(set.contains(target)){
-        target++;
-     }
-     return target ;
+        int target = 1 ;
+
+        for(int num : nums ){
+
+            if(num > 0 && num  == target ) {
+
+                target++;
+            }else if(num > target){
+
+                return target ;
+            }
+        }
+        return target  ;
     }
 }
