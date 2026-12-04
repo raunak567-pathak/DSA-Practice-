@@ -1,10 +1,11 @@
 class Solution {
     public int findFinalValue(int[] nums, int original) {
-        Set<Integer> set = new HashSet<>();
+        
+        Set<Integer> set = new HashSet<>() ;
 
-        for(int num : nums){
+        for(int num : nums ){
 
-            set.add(num);
+            set.add(num) ;
         }
 
         while(set.contains(original)){
