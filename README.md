@@ -603,6 +603,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0541-reverse-string-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0567-permutation-in-string](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0567-permutation-in-string) |
+| [0606-construct-string-from-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0606-construct-string-from-binary-tree) |
 | [0647-palindromic-substrings](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0647-palindromic-substrings) |
 | [0649-dota2-senate](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0649-dota2-senate) |
 | [0657-robot-return-to-origin](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0657-robot-return-to-origin) |
@@ -972,6 +973,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0513-find-bottom-left-tree-value](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0513-find-bottom-left-tree-value) |
 | [0543-diameter-of-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0543-diameter-of-binary-tree) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0559-maximum-depth-of-n-ary-tree) |
+| [0606-construct-string-from-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0606-construct-string-from-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0617-merge-two-binary-trees) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0652-find-duplicate-subtrees](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0652-find-duplicate-subtrees) |
@@ -1023,6 +1025,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0543-diameter-of-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0547-number-of-provinces) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0559-maximum-depth-of-n-ary-tree) |
+| [0606-construct-string-from-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0606-construct-string-from-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0617-merge-two-binary-trees) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0652-find-duplicate-subtrees](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0652-find-duplicate-subtrees) |
@@ -1107,6 +1110,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0437-path-sum-iii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0437-path-sum-iii) |
 | [0513-find-bottom-left-tree-value](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0513-find-bottom-left-tree-value) |
 | [0543-diameter-of-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0543-diameter-of-binary-tree) |
+| [0606-construct-string-from-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0606-construct-string-from-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0617-merge-two-binary-trees) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0652-find-duplicate-subtrees](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0652-find-duplicate-subtrees) |
