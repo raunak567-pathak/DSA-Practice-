@@ -32,7 +32,7 @@ class Solution {
 
         for(Node child : root.children){
 
-            helper(root , list ) ;
+            helper(child , list ) ;
         }
     }
 }
