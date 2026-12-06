@@ -1,7 +1,7 @@
 class Solution {
     public String replaceWords(List<String> dictionary, String sentence) {
         
-        Set<String> set = new HashSet<>(dictionary)
+        Set<String> set = new HashSet<>(dictionary) ;
 
             String [] w = sentence.split(" ");
 
