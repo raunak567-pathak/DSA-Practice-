@@ -3,7 +3,7 @@ class Solution {
         
         Set<String> set = new HashSet<>(dictionary)
 
-            String [] word = sentence.split(" ");
+            String [] w = sentence.split(" ");
 
             StringBuilder res = new StringBuilder() ;
 
