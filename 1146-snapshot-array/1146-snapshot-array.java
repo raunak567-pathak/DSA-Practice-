@@ -20,7 +20,7 @@ Map<Integer,Integer> list ;
     
     public int get(int index, int snap_id) {
         
-        for(int i = snap_id ; i >= 0 ; i++)
+        for(int i = snap_id ; i >= 0 ; i--)
             if(res.get(i).containsKey(index))
                 return res.get(i).get(index) ;
                 return 0 ;
