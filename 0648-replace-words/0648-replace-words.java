@@ -3,7 +3,7 @@ class Solution {
         
         Set<String> set = new HashSet<>(dictionary) ;
 
-            String [] w = sentence.split(" ");
+            String [] word = sentence.split(" ");
 
             StringBuilder res = new StringBuilder() ;
 
@@ -20,7 +20,7 @@ class Solution {
 
     String helper(String w  , Set<String> set){
 
-        for(int i = 1 ; i < w.lnegth() ; i++){
+        for(int i = 1 ; i < w.length() ; i++){
 
             String pre = w.substring(0 , i );
 
