@@ -983,6 +983,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0513-find-bottom-left-tree-value](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0513-find-bottom-left-tree-value) |
 | [0543-diameter-of-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0543-diameter-of-binary-tree) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0559-maximum-depth-of-n-ary-tree) |
+| [0572-subtree-of-another-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0572-subtree-of-another-tree) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0590-n-ary-tree-postorder-traversal) |
 | [0606-construct-string-from-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0606-construct-string-from-binary-tree) |
@@ -1037,6 +1038,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0543-diameter-of-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0547-number-of-provinces) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0559-maximum-depth-of-n-ary-tree) |
+| [0572-subtree-of-another-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0572-subtree-of-another-tree) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0590-n-ary-tree-postorder-traversal) |
 | [0606-construct-string-from-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0606-construct-string-from-binary-tree) |
@@ -1124,6 +1126,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0437-path-sum-iii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0437-path-sum-iii) |
 | [0513-find-bottom-left-tree-value](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0513-find-bottom-left-tree-value) |
 | [0543-diameter-of-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0543-diameter-of-binary-tree) |
+| [0572-subtree-of-another-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0572-subtree-of-another-tree) |
 | [0606-construct-string-from-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0606-construct-string-from-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0617-merge-two-binary-trees) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0637-average-of-levels-in-binary-tree) |
@@ -1804,6 +1807,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0187-repeated-dna-sequences) |
+| [0572-subtree-of-another-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0572-subtree-of-another-tree) |
 | [0705-design-hashset](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0706-design-hashmap) |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
@@ -2037,6 +2041,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0459-repeated-substring-pattern](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0459-repeated-substring-pattern) |
+| [0572-subtree-of-another-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0572-subtree-of-another-tree) |
 | [0796-rotate-string](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0796-rotate-string) |
 | [1023-camelcase-matching](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1023-camelcase-matching) |
 | [1408-string-matching-in-an-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1408-string-matching-in-an-array) |
