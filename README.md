@@ -563,6 +563,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [2563-count-the-number-of-fair-pairs](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2563-count-the-number-of-fair-pairs) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [2938-separate-black-and-white-balls](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2938-separate-black-and-white-balls) |
+| [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3750-minimum-number-of-flips-to-reverse-binary-string) |
 ## String
@@ -722,6 +723,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 | [2938-separate-black-and-white-balls](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2938-separate-black-and-white-balls) |
 | [2942-find-words-containing-character](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2942-find-words-containing-character) |
+| [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 | [3110-score-of-a-string](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3110-score-of-a-string) |
@@ -1415,6 +1417,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [2563-count-the-number-of-fair-pairs](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2563-count-the-number-of-fair-pairs) |
 | [2779-maximum-beauty-of-an-array-after-applying-operation](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2779-maximum-beauty-of-an-array-after-applying-operation) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
+| [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 | [3477-fruits-into-baskets-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3477-fruits-into-baskets-ii) |
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3759-count-elements-with-at-least-k-greater-values) |
 ## Sliding Window
@@ -1811,6 +1814,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0187-repeated-dna-sequences](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0187-repeated-dna-sequences) |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 | [2261-k-divisible-elements-subarrays](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2261-k-divisible-elements-subarrays) |
+| [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 ## Hash Function
 |  |
@@ -1821,6 +1825,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0706-design-hashmap](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0706-design-hashmap) |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 | [2261-k-divisible-elements-subarrays](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2261-k-divisible-elements-subarrays) |
+| [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 ## Z Algorithm
 |  |
@@ -1828,11 +1833,13 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0187-repeated-dna-sequences](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0187-repeated-dna-sequences) |
 | [0459-repeated-substring-pattern](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0459-repeated-substring-pattern) |
+| [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 ## Boyer–Moore String-Search Algorithm
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0187-repeated-dna-sequences](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0187-repeated-dna-sequences) |
+| [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 ## Minimax
 |  |
 | ------- |
@@ -2057,6 +2064,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [1408-string-matching-in-an-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1408-string-matching-in-an-array) |
 | [1668-maximum-repeating-substring](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1668-maximum-repeating-substring) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2185-counting-words-with-a-given-prefix) |
+| [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 ## Binary Lifting
 |  |
@@ -2186,6 +2194,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0459-repeated-substring-pattern](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0459-repeated-substring-pattern) |
+| [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
