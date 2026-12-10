@@ -258,6 +258,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [2161-partition-array-according-to-given-pivot](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2206-divide-array-into-equal-pairs](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2206-divide-array-into-equal-pairs) |
+| [2215-find-the-difference-of-two-arrays](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2256-minimum-average-difference](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2256-minimum-average-difference) |
 | [2261-k-divisible-elements-subarrays](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2261-k-divisible-elements-subarrays) |
 | [2270-number-of-ways-to-split-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2270-number-of-ways-to-split-array) |
@@ -445,6 +446,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [2085-count-common-words-with-one-occurrence](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2206-divide-array-into-equal-pairs](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2206-divide-array-into-equal-pairs) |
+| [2215-find-the-difference-of-two-arrays](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2261-k-divisible-elements-subarrays](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2261-k-divisible-elements-subarrays) |
 | [2295-replace-elements-in-an-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2295-replace-elements-in-an-array) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
