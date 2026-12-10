@@ -1,22 +1,23 @@
 class Solution {
     public List<List<Integer>> subsets(int[] nums) {
-        Arrays.sort(nums) ;
+        
 
-        List<List<Integer>> list = new ArrayList<>() ;
+        int total = 1 << nums.length ;
+
+        List<List<Integer>> list = new ArrayList<>(total) ;
 
         list.add(new ArrayList<>()) ;
 
         for(int i = 0 ; i < nums.length ; i++){
 
-            int n = list.size() ;
+            int curr = list.size() ;
 
-            for(int j = 0 ; j < n ; j++){
+            for(int j = 0 ; j < curr ; j++){
 
-                List<Integer> set  = new ArrayList<>(list.get(j));
+                List<Integer> res = new ArrayList<>(list.get(j)) ;
 
-                set.add(nums[i]) ;
-
-                list.add(set) ;
+                res.add(nums[i]);
+                list.add(res) ;
             }
         }
         return list ;
