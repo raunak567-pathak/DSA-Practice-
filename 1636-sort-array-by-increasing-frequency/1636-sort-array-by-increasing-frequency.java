@@ -1,28 +1,36 @@
 class Solution {
     public int[] frequencySort(int[] nums) {
-        Map<Integer,Integer> map = new HashMap<>();
+        
+        Map<Integer,Integer> map = new HashMap<>() ;
 
-        for(int num : nums){
+        for(int num : nums ){
 
-            map.put(num , map.getOrDefault(num , 0) + 1);
+            map.put(num , map.getOrDefault(num , 0 ) + 1 ) ;
         }
 
-        PriorityQueue<Integer> q = new PriorityQueue<>((a  , b ) -> 
-        {
+        PriorityQueue<Integer> q = new PriorityQueue<>((a , b ) ->{
+
             if(map.get(a).equals(map.get(b))){
+
                 return b - a ;
             }
+
             return map.get(a) - map.get(b);
         });
 
-        for(int num : nums){
-            q.add(num);
+
+        for(int num : nums ){
+
+            q.add(num) ;
         }
 
-        int [] ans = new int [nums.length];
+        int [] ans = new int [nums.length] ;
+
         for(int i = 0 ; i < nums.length ; i++){
-            ans[i] = q.poll();
+
+            ans[i] = q.poll() ;
         }
-        return ans;
+
+        return ans ;
     }
 }
