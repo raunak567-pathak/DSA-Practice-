@@ -870,6 +870,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [2520-count-the-digits-that-divide-a-number](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [2549-count-distinct-numbers-on-board](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2549-count-distinct-numbers-on-board) |
+| [2651-calculate-delayed-arrival-time](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2651-calculate-delayed-arrival-time) |
 | [2652-sum-multiples](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2652-sum-multiples) |
 | [2729-check-if-the-number-is-fascinating](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2729-check-if-the-number-is-fascinating) |
 | [2745-construct-the-longest-new-string](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2745-construct-the-longest-new-string) |
