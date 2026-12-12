@@ -285,6 +285,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [2498-frog-jump-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2498-frog-jump-ii) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [2530-maximal-score-after-applying-k-operations](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2530-maximal-score-after-applying-k-operations) |
+| [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2536-increment-submatrices-by-one](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2536-increment-submatrices-by-one) |
 | [2540-minimum-common-value](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2540-minimum-common-value) |
 | [2542-maximum-subsequence-score](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2542-maximum-subsequence-score) |
@@ -876,6 +877,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [2485-find-the-pivot-integer](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2485-find-the-pivot-integer) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2521-distinct-prime-factors-of-product-of-array) |
+| [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2549-count-distinct-numbers-on-board](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2549-count-distinct-numbers-on-board) |
 | [2651-calculate-delayed-arrival-time](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2651-calculate-delayed-arrival-time) |
 | [2652-sum-multiples](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2652-sum-multiples) |
