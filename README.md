@@ -267,6 +267,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [2261-k-divisible-elements-subarrays](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2261-k-divisible-elements-subarrays) |
 | [2270-number-of-ways-to-split-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2270-number-of-ways-to-split-array) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2273-find-resultant-array-after-removing-anagrams) |
+| [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2275-largest-combination-with-bitwise-and-greater-than-zero) |
 | [2295-replace-elements-in-an-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2295-replace-elements-in-an-array) |
 | [2342-max-sum-of-a-pair-with-equal-sum-of-digits](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2342-max-sum-of-a-pair-with-equal-sum-of-digits) |
 | [2352-equal-row-and-column-pairs](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2352-equal-row-and-column-pairs) |
@@ -462,6 +463,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [2215-find-the-difference-of-two-arrays](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2261-k-divisible-elements-subarrays](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2261-k-divisible-elements-subarrays) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2273-find-resultant-array-after-removing-anagrams) |
+| [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2275-largest-combination-with-bitwise-and-greater-than-zero) |
 | [2295-replace-elements-in-an-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2295-replace-elements-in-an-array) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
 | [2336-smallest-number-in-infinite-set](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2336-smallest-number-in-infinite-set) |
@@ -996,6 +998,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [2002-maximum-product-of-the-length-of-two-palindromic-subsequences](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2002-maximum-product-of-the-length-of-two-palindromic-subsequences) |
 | [2032-two-out-of-three](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2032-two-out-of-three) |
 | [2206-divide-array-into-equal-pairs](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2206-divide-array-into-equal-pairs) |
+| [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2275-largest-combination-with-bitwise-and-greater-than-zero) |
 | [2351-first-letter-to-appear-twice](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2351-first-letter-to-appear-twice) |
 | [2401-longest-nice-subarray](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2401-longest-nice-subarray) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
@@ -1776,6 +1779,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [2053-kth-distinct-string-in-an-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2206-divide-array-into-equal-pairs](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2206-divide-array-into-equal-pairs) |
+| [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2275-largest-combination-with-bitwise-and-greater-than-zero) |
 | [2351-first-letter-to-appear-twice](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2351-first-letter-to-appear-twice) |
 | [2364-count-number-of-bad-pairs](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2364-count-number-of-bad-pairs) |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
