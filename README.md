@@ -378,6 +378,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0242-valid-anagram](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0290-word-pattern) |
+| [0299-bulls-and-cows](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0299-bulls-and-cows) |
 | [0347-top-k-frequent-elements](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -623,6 +624,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0242-valid-anagram](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0257-binary-tree-paths) |
 | [0290-word-pattern](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0290-word-pattern) |
+| [0299-bulls-and-cows](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0299-bulls-and-cows) |
 | [0316-remove-duplicate-letters](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0316-remove-duplicate-letters) |
 | [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0331-verify-preorder-serialization-of-a-binary-tree) |
 | [0344-reverse-string](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0344-reverse-string) |
@@ -1745,6 +1747,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | ------- |
 | [0169-majority-element](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0229-majority-element-ii) |
+| [0299-bulls-and-cows](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0299-bulls-and-cows) |
 | [0347-top-k-frequent-elements](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0387-first-unique-character-in-a-string) |
