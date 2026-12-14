@@ -1,20 +1,25 @@
 class Solution {
     public int wiggleMaxLength(int[] nums) {
-        int n = nums.length ;
 
-        if(n <  2)return n ;
+       int n = nums.length ;
 
-        int up  = 1 ;
-        int down = 1;
+       if(n < 2 ) return n ;
 
-        for(int i = 1 ; i < nums.length ; i++){
-            if(nums[i] > nums[i-1]){
-                up = down + 1 ;
-            }
-            else if(nums[i] < nums[i -1]){
-                down = up + 1 ;
-            }
+       int up = 1 ;
+       int down = 1 ;
+
+       for(int i = 1 ; i < nums.length ; i++){
+
+        if(nums[i] > nums[i-1]){
+
+            up = down + 1 ;
         }
-        return Math.max(up , down );
+        if(nums[i] < nums[i- 1]){
+
+            down = up + 1 ;
+        }
+       }
+
+       return Math.max(up , down ) ;
     }
 }
