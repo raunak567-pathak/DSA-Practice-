@@ -113,6 +113,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0628-maximum-product-of-three-numbers](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0645-set-mismatch) |
+| [0646-maximum-length-of-pair-chain](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0646-maximum-length-of-pair-chain) |
 | [0648-replace-words](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0648-replace-words) |
 | [0654-maximum-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0654-maximum-binary-tree) |
 | [0658-find-k-closest-elements](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0658-find-k-closest-elements) |
@@ -1332,6 +1333,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0605-can-place-flowers](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0605-can-place-flowers) |
 | [0611-valid-triangle-number](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0611-valid-triangle-number) |
+| [0646-maximum-length-of-pair-chain](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0646-maximum-length-of-pair-chain) |
 | [0649-dota2-senate](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0649-dota2-senate) |
 | [0680-valid-palindrome-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0680-valid-palindrome-ii) |
 | [0738-monotone-increasing-digits](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0738-monotone-increasing-digits) |
@@ -1560,6 +1562,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0611-valid-triangle-number](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0611-valid-triangle-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0645-set-mismatch) |
+| [0646-maximum-length-of-pair-chain](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0646-maximum-length-of-pair-chain) |
 | [0658-find-k-closest-elements](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0658-find-k-closest-elements) |
 | [0692-top-k-frequent-words](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0692-top-k-frequent-words) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0747-largest-number-at-least-twice-of-others) |
@@ -1689,6 +1692,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0509-fibonacci-number](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0509-fibonacci-number) |
 | [0516-longest-palindromic-subsequence](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0516-longest-palindromic-subsequence) |
 | [0526-beautiful-arrangement](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0526-beautiful-arrangement) |
+| [0646-maximum-length-of-pair-chain](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0646-maximum-length-of-pair-chain) |
 | [0647-palindromic-substrings](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0647-palindromic-substrings) |
 | [0746-min-cost-climbing-stairs](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0746-min-cost-climbing-stairs) |
 | [0792-number-of-matching-subsequences](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0792-number-of-matching-subsequences) |
@@ -2294,6 +2298,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0300-longest-increasing-subsequence) |
+| [0646-maximum-length-of-pair-chain](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0646-maximum-length-of-pair-chain) |
 | [0944-delete-columns-to-make-sorted](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0944-delete-columns-to-make-sorted) |
 ## Flow Network
 |  |
