@@ -689,6 +689,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [1002-find-common-characters](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1002-find-common-characters) |
 | [1021-remove-outermost-parentheses](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1021-remove-outermost-parentheses) |
 | [1023-camelcase-matching](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1023-camelcase-matching) |
+| [1041-robot-bounded-in-circle](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1041-robot-bounded-in-circle) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1081-smallest-subsequence-of-distinct-characters) |
@@ -860,6 +861,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0976-largest-perimeter-triangle](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0976-largest-perimeter-triangle) |
 | [0989-add-to-array-form-of-integer](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0989-add-to-array-form-of-integer) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1015-smallest-integer-divisible-by-k) |
+| [1041-robot-bounded-in-circle](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1041-robot-bounded-in-circle) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1137-n-th-tribonacci-number](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1137-n-th-tribonacci-number) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
@@ -1860,6 +1862,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0735-asteroid-collision](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0844-backspace-string-compare) |
 | [0867-transpose-matrix](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0867-transpose-matrix) |
+| [1041-robot-bounded-in-circle](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1041-robot-bounded-in-circle) |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
 | [1518-water-bottles](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1518-water-bottles) |
 | [1688-count-of-matches-in-tournament](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1688-count-of-matches-in-tournament) |
