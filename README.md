@@ -792,6 +792,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [3110-score-of-a-string](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3110-score-of-a-string) |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3121-count-the-number-of-special-characters-ii) |
 | [3136-valid-word](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3136-valid-word) |
+| [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3168-minimum-number-of-chairs-in-a-waiting-room) |
 | [3174-clear-digits](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3174-clear-digits) |
 | [3223-minimum-length-of-string-after-operations](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3223-minimum-length-of-string-after-operations) |
 | [3228-maximum-number-of-operations-to-move-ones-to-the-end](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3228-maximum-number-of-operations-to-move-ones-to-the-end) |
@@ -1902,6 +1903,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [2558-take-gifts-from-the-richest-pile](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [2974-minimum-number-game](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2974-minimum-number-game) |
+| [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3168-minimum-number-of-chairs-in-a-waiting-room) |
 | [3174-clear-digits](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3174-clear-digits) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
