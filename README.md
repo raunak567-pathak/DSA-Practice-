@@ -179,6 +179,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [1089-duplicate-zeros](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1089-duplicate-zeros) |
 | [1130-minimum-cost-tree-from-leaf-values](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1130-minimum-cost-tree-from-leaf-values) |
 | [1146-snapshot-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1146-snapshot-array) |
+| [1184-distance-between-bus-stops](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1184-distance-between-bus-stops) |
 | [1200-minimum-absolute-difference](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1200-minimum-absolute-difference) |
 | [1207-unique-number-of-occurrences](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1207-unique-number-of-occurrences) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
