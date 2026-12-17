@@ -565,6 +565,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0349-intersection-of-two-arrays](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0392-is-subsequence](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0392-is-subsequence) |
+| [0443-string-compression](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0443-string-compression) |
 | [0455-assign-cookies](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0455-assign-cookies) |
 | [0475-heaters](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0475-heaters) |
 | [0524-longest-word-in-dictionary-through-deleting](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0524-longest-word-in-dictionary-through-deleting) |
@@ -661,6 +662,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0424-longest-repeating-character-replacement](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0424-longest-repeating-character-replacement) |
 | [0434-number-of-segments-in-a-string](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0434-number-of-segments-in-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0443-string-compression](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0443-string-compression) |
 | [0451-sort-characters-by-frequency](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0451-sort-characters-by-frequency) |
 | [0459-repeated-substring-pattern](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0459-repeated-substring-pattern) |
 | [0504-base-7](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0504-base-7) |
