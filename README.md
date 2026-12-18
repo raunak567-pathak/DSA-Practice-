@@ -1051,6 +1051,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [2002-maximum-product-of-the-length-of-two-palindromic-subsequences](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2002-maximum-product-of-the-length-of-two-palindromic-subsequences) |
 | [2032-two-out-of-three](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2032-two-out-of-three) |
 | [2206-divide-array-into-equal-pairs](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2206-divide-array-into-equal-pairs) |
+| [2220-minimum-bit-flips-to-convert-number](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2275-largest-combination-with-bitwise-and-greater-than-zero) |
 | [2351-first-letter-to-appear-twice](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2351-first-letter-to-appear-twice) |
 | [2401-longest-nice-subarray](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2401-longest-nice-subarray) |
