@@ -8,7 +8,7 @@ class Solution {
 
     count += ans & 1 ;
 
-    ans >> 1 ;
+    ans >>= 1 ;
      }
      return count ;
     }
