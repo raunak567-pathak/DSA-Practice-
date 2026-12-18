@@ -9,7 +9,7 @@ class Solution {
 
             String curr = num.substring(i , i + 3) ;
 
-                if(String.compareTo(curr) > 0){
+                if(curr.compareTo(curr) > 0){
 
 
                     res = curr ;
