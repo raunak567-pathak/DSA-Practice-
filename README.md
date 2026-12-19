@@ -562,6 +562,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0088-merge-sorted-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0125-valid-palindrome) |
 | [0142-linked-list-cycle-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0148-sort-list) |
 | [0151-reverse-words-in-a-string](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0151-reverse-words-in-a-string) |
 | [0160-intersection-of-two-linked-lists](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -1283,6 +1284,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0138-copy-list-with-random-pointer](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0138-copy-list-with-random-pointer) |
 | [0142-linked-list-cycle-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0142-linked-list-cycle-ii) |
 | [0147-insertion-sort-list](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0147-insertion-sort-list) |
+| [0148-sort-list](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0206-reverse-linked-list) |
@@ -1591,6 +1593,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0075-sort-colors](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0088-merge-sorted-array) |
 | [0147-insertion-sort-list](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0147-insertion-sort-list) |
+| [0148-sort-list](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0148-sort-list) |
 | [0164-maximum-gap](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0179-largest-number) |
@@ -2066,6 +2069,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0053-maximum-subarray](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0053-maximum-subarray) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0148-sort-list](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0191-number-of-1-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0215-kth-largest-element-in-an-array) |
@@ -2262,6 +2266,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 ## Merge Sort
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0148-sort-list) |
 | [0912-sort-an-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0912-sort-an-array) |
 ## Radix Sort
 |  |
