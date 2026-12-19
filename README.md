@@ -136,6 +136,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0766-toeplitz-matrix](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0766-toeplitz-matrix) |
 | [0769-max-chunks-to-make-sorted](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0769-max-chunks-to-make-sorted) |
 | [0792-number-of-matching-subsequences](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0792-number-of-matching-subsequences) |
+| [0795-number-of-subarrays-with-bounded-maximum](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
 | [0812-largest-triangle-area](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0812-largest-triangle-area) |
 | [0817-linked-list-components](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0817-linked-list-components) |
 | [0825-friends-of-appropriate-ages](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0825-friends-of-appropriate-ages) |
@@ -591,6 +592,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0658-find-k-closest-elements](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0658-find-k-closest-elements) |
 | [0680-valid-palindrome-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0680-valid-palindrome-ii) |
 | [0696-count-binary-substrings](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0696-count-binary-substrings) |
+| [0795-number-of-subarrays-with-bounded-maximum](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
 | [0825-friends-of-appropriate-ages](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0825-friends-of-appropriate-ages) |
 | [0844-backspace-string-compare](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0844-backspace-string-compare) |
 | [0845-longest-mountain-in-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0845-longest-mountain-in-array) |
