@@ -1109,6 +1109,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0671-second-minimum-node-in-a-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0700-search-in-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0814-binary-tree-pruning](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0814-binary-tree-pruning) |
 | [0872-leaf-similar-trees](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0872-leaf-similar-trees) |
 | [0938-range-sum-of-bst](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0938-range-sum-of-bst) |
@@ -1162,6 +1163,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0671-second-minimum-node-in-a-binary-tree) |
 | [0695-max-area-of-island](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0695-max-area-of-island) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0814-binary-tree-pruning](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0814-binary-tree-pruning) |
 | [0872-leaf-similar-trees](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0872-leaf-similar-trees) |
 | [0938-range-sum-of-bst](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0938-range-sum-of-bst) |
@@ -1202,6 +1204,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0637-average-of-levels-in-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0695-max-area-of-island](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0695-max-area-of-island) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0965-univalued-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0965-univalued-binary-tree) |
 | [1020-number-of-enclaves](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1020-number-of-enclaves) |
 | [1267-count-servers-that-communicate](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1267-count-servers-that-communicate) |
@@ -1252,6 +1255,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0671-second-minimum-node-in-a-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0700-search-in-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0814-binary-tree-pruning](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0814-binary-tree-pruning) |
 | [0872-leaf-similar-trees](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0872-leaf-similar-trees) |
 | [0938-range-sum-of-bst](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0938-range-sum-of-bst) |
@@ -2161,6 +2165,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0700-search-in-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0938-range-sum-of-bst](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0938-range-sum-of-bst) |
 ## Data Stream
 |  |
