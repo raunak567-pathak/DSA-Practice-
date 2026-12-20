@@ -10,31 +10,31 @@
  */
 class Solution {
     public ListNode deleteMiddle(ListNode head) {
-       if(head == null || head.next == null) {
-        return null;
-       }
-      
-       ListNode q1 =  head ;
-       int count = 0 ;
+        
+        if(head == null || head.next == null){
+            return null ;
 
-       while(q1 != null){
+        }
 
-        count++;
-        q1 = q1.next ;
-       }
+        ListNode temp = head ;
+        int count = 0 ;
 
-       int mid = count / 2 ;
+        while(temp  !=  null){
+            count++;
+            temp = temp.next ;
+        }
 
-       ListNode temp = head ;
+         int mid = count /  2 ;
+        ListNode curr = head ;
+       
+        int a = 0 ;
 
-       int a = 0 ;
-
-       while(a != mid - 1){
-        temp = temp.next ;
-        a++;
-       }
-
-       temp.next = temp.next.next ;
-       return head ; 
+        
+            while(a != mid - 1){
+                curr = curr.next ;
+                a++;
+            }
+            curr.next = curr.next.next;
+        return head ;
     }
 }
