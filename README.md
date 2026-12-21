@@ -148,6 +148,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0853-car-fleet](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0853-car-fleet) |
 | [0860-lemonade-change](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0860-lemonade-change) |
 | [0867-transpose-matrix](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0867-transpose-matrix) |
+| [0873-length-of-longest-fibonacci-subsequence](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0873-length-of-longest-fibonacci-subsequence) |
 | [0875-koko-eating-bananas](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0877-stone-game) |
 | [0883-projection-area-of-3d-shapes](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0883-projection-area-of-3d-shapes) |
@@ -444,6 +445,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0792-number-of-matching-subsequences](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0792-number-of-matching-subsequences) |
 | [0817-linked-list-components](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0817-linked-list-components) |
 | [0840-magic-squares-in-grid](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0840-magic-squares-in-grid) |
+| [0873-length-of-longest-fibonacci-subsequence](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0873-length-of-longest-fibonacci-subsequence) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0904-fruit-into-baskets](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0904-fruit-into-baskets) |
 | [0929-unique-email-addresses](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0929-unique-email-addresses) |
@@ -1780,6 +1782,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0746-min-cost-climbing-stairs](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0746-min-cost-climbing-stairs) |
 | [0792-number-of-matching-subsequences](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0792-number-of-matching-subsequences) |
 | [0845-longest-mountain-in-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0845-longest-mountain-in-array) |
+| [0873-length-of-longest-fibonacci-subsequence](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0873-length-of-longest-fibonacci-subsequence) |
 | [0877-stone-game](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0877-stone-game) |
 | [0898-bitwise-ors-of-subarrays](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0898-bitwise-ors-of-subarrays) |
 | [0926-flip-string-to-monotone-increasing](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0926-flip-string-to-monotone-increasing) |
