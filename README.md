@@ -463,6 +463,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [1189-maximum-number-of-balloons](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1189-maximum-number-of-balloons) |
 | [1207-unique-number-of-occurrences](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1207-unique-number-of-occurrences) |
 | [1248-count-number-of-nice-subarrays](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1248-count-number-of-nice-subarrays) |
+| [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1331-rank-transform-of-an-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1331-rank-transform-of-an-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1346-check-if-n-and-its-double-exist) |
@@ -1137,6 +1138,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0965-univalued-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0965-univalued-binary-tree) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1026-maximum-difference-between-node-and-ancestor) |
+| [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2236-root-equals-sum-of-children) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2331-evaluate-boolean-binary-tree) |
@@ -1192,6 +1194,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [1020-number-of-enclaves](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1020-number-of-enclaves) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1026-maximum-difference-between-node-and-ancestor) |
+| [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
 | [1267-count-servers-that-communicate](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1267-count-servers-that-communicate) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1971-find-if-path-exists-in-graph) |
@@ -1227,6 +1230,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0695-max-area-of-island](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0695-max-area-of-island) |
 | [0965-univalued-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0965-univalued-binary-tree) |
 | [1020-number-of-enclaves](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1020-number-of-enclaves) |
+| [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
 | [1267-count-servers-that-communicate](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1267-count-servers-that-communicate) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1971-find-if-path-exists-in-graph) |
@@ -1283,6 +1287,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0965-univalued-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0965-univalued-binary-tree) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1026-maximum-difference-between-node-and-ancestor) |
+| [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2236-root-equals-sum-of-children) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2331-evaluate-boolean-binary-tree) |
@@ -2183,6 +2188,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0731-my-calendar-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0731-my-calendar-ii) |
 | [0933-number-of-recent-calls](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0933-number-of-recent-calls) |
 | [1146-snapshot-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1146-snapshot-array) |
+| [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
 | [1352-product-of-the-last-k-numbers](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1352-product-of-the-last-k-numbers) |
 | [1845-seat-reservation-manager](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1845-seat-reservation-manager) |
 | [2336-smallest-number-in-infinite-set](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/2336-smallest-number-in-infinite-set) |
