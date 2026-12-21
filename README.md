@@ -151,6 +151,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0875-koko-eating-bananas](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0877-stone-game) |
 | [0883-projection-area-of-3d-shapes](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0883-projection-area-of-3d-shapes) |
+| [0898-bitwise-ors-of-subarrays](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0898-bitwise-ors-of-subarrays) |
 | [0904-fruit-into-baskets](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0904-fruit-into-baskets) |
 | [0905-sort-array-by-parity](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0912-sort-an-array) |
@@ -1047,6 +1048,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0693-binary-number-with-alternating-bits](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0693-binary-number-with-alternating-bits) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0868-binary-gap](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0868-binary-gap) |
+| [0898-bitwise-ors-of-subarrays](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0898-bitwise-ors-of-subarrays) |
 | [1009-complement-of-base-10-integer](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1009-complement-of-base-10-integer) |
 | [1018-binary-prefix-divisible-by-5](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1018-binary-prefix-divisible-by-5) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -1777,6 +1779,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0792-number-of-matching-subsequences](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0792-number-of-matching-subsequences) |
 | [0845-longest-mountain-in-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0845-longest-mountain-in-array) |
 | [0877-stone-game](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0877-stone-game) |
+| [0898-bitwise-ors-of-subarrays](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0898-bitwise-ors-of-subarrays) |
 | [0926-flip-string-to-monotone-increasing](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0926-flip-string-to-monotone-increasing) |
 | [0978-longest-turbulent-subarray](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0978-longest-turbulent-subarray) |
 | [1027-longest-arithmetic-subsequence](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1027-longest-arithmetic-subsequence) |
