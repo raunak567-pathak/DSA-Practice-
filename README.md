@@ -834,6 +834,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [3223-minimum-length-of-string-after-operations](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3223-minimum-length-of-string-after-operations) |
 | [3228-maximum-number-of-operations-to-move-ones-to-the-end](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3228-maximum-number-of-operations-to-move-ones-to-the-end) |
 | [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3258-count-substrings-that-satisfy-k-constraint-i) |
+| [3280-convert-date-to-binary](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3280-convert-date-to-binary) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
 | [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3461-check-if-digits-are-equal-in-string-after-operations-i) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3541-find-most-frequent-vowel-and-consonant) |
@@ -977,6 +978,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [3222-find-the-winning-player-in-coin-game](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
+| [3280-convert-date-to-binary](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3280-convert-date-to-binary) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3304-find-the-k-th-character-in-string-game-i) |
