@@ -410,6 +410,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0169-majority-element](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0169-majority-element) |
 | [0187-repeated-dna-sequences](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0187-repeated-dna-sequences) |
 | [0202-happy-number](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0202-happy-number) |
+| [0205-isomorphic-strings](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0229-majority-element-ii) |
@@ -676,6 +677,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0171-excel-sheet-column-number](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0171-excel-sheet-column-number) |
 | [0179-largest-number](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0179-largest-number) |
 | [0187-repeated-dna-sequences](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0187-repeated-dna-sequences) |
+| [0205-isomorphic-strings](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0257-binary-tree-paths) |
 | [0290-word-pattern](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0290-word-pattern) |
