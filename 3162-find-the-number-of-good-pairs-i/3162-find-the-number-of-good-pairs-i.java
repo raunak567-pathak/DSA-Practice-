@@ -1,19 +1,41 @@
 class Solution {
     public int numberOfPairs(int[] nums1, int[] nums2, int k) {
         
-        int m = nums1.length;
-        int n = nums2.length;
-        int count = 0 ;
+        Map<Integer,Integer> map = new HashMap<>();
 
+        for(int num : nums2){
 
-        for(int i = 0 ; i  < m ; i++){
-            for(int j = 0 ; j < n ; j++){
+            map.put(num , map.getOrDefault(num , 0) + 1 );
+        }
 
-                if(nums1[i] % (nums2[j] * k) == 0){
-                    count++;
+        if(k == 0){
+            return 0 ;
+        }
+        long count = 0 ;
+
+        for(int num : nums1 ){
+
+            if(num % k != 0){
+                continue ;
+            }
+
+            int target = num / k ; 
+
+            for(int i = 1 ; i * i <= target ; i++){
+
+                if(target % i == 0){
+
+                    count += map.getOrDefault(i , 0 ) ;
+
+                    int other = target / i ;
+
+                    if(other != i){
+
+                        count += map.getOrDefault(other , 0 );
+                    }
                 }
             }
         }
-        return count ;
+        return (int)count ;
     }
 }
