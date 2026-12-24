@@ -40,6 +40,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0119-pascals-triangle-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0128-longest-consecutive-sequence](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0130-surrounded-regions) |
 | [0134-gas-station](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0134-gas-station) |
 | [0136-single-number](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0136-single-number) |
@@ -402,6 +403,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0041-first-missing-positive](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0073-set-matrix-zeroes) |
+| [0128-longest-consecutive-sequence](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0128-longest-consecutive-sequence) |
 | [0138-copy-list-with-random-pointer](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0138-copy-list-with-random-pointer) |
 | [0142-linked-list-cycle-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0160-intersection-of-two-linked-lists) |
@@ -2408,6 +2410,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 ## Union-Find
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0547-number-of-provinces) |
