@@ -6,32 +6,28 @@ class Solution {
         }
 
        int n = nums.length ;
-       int count = 1 ;
-       int max = 1 ;
+       int max =  0 ;
+       Map<Integer,Integer> map = new HashMap<>();
 
-    Set<Integer> set = new HashSet<>(n);
+       for(int num : nums){
 
-    for(int num : nums){
+        if(map.containsKey(num)){
 
-        set.add(num);
-    }
-
-    for(int num : set){
-
-        if(!set.contains(num - 1)){
-
-            int curr = num ;
-            count = 1 ;
-
-            while(set.contains(curr + 1)){
-
-                count++;
-                curr++;
-            }
-           
+            continue ;
         }
-         max = Math.max(max , count );
-    }
-    return max ;
+
+        int left = map.getOrDefault(num - 1 , 0);
+        int right = map.getOrDefault(num + 1 , 0);
+
+        int curr = left + right + 1 ;
+
+        map.put(num , curr) ;
+
+        max = Math.max(max , curr );
+
+        map.put(num - left , curr);
+        map.put(num + right , curr);
+       }
+       return max ;
     }
 }
