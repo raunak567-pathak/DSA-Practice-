@@ -8,6 +8,10 @@ class Solution {
             map.put(num , map.getOrDefault(num , 0) + 1 );
         }
 
+        if(k == 0){
+            return 0 ;
+        }
+
         long count = 0 ;
 
         for(int num : nums1 ){
