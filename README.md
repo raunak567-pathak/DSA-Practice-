@@ -361,6 +361,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3162-find-the-number-of-good-pairs-i) |
+| [3164-find-the-number-of-good-pairs-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3164-find-the-number-of-good-pairs-ii) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
@@ -547,6 +548,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3162-find-the-number-of-good-pairs-i) |
+| [3164-find-the-number-of-good-pairs-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3164-find-the-number-of-good-pairs-ii) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3223-minimum-length-of-string-after-operations](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3223-minimum-length-of-string-after-operations) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
