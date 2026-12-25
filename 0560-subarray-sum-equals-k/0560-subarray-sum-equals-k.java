@@ -1,20 +1,28 @@
 class Solution {
     public int subarraySum(int[] nums, int k) {
-        int count = 0 ;
-        int sum = 0 ;
+        int left = 0 ;
+        int right = 0 ;
 
-        Map<Integer,Integer> map = new HashMap<>();
-        map.put(0 , 1);
+        int sum = nums[0] ;
 
-        for(int i = 0 ; i < nums.length ; i++){
+        int max = 0 ;
 
-            sum += nums[i ];
+        int n = nums.length ;
+        
 
-            if(map.containsKey(sum - k)){
-                count += map.get(sum - k);
+        while(right < n){
+            while(left <= right && sum > k){
+
+                sum -= nums[left];
+                left++;
             }
-            map.put(sum , map.getOrDefault(sum  , 0 ) + 1);
+
+            if(sum == k){
+                max = Math.max(max , right - left + 1);
+            }
+            right++;
+            if(right < n)sum += nums[right];
         }
-        return count ; 
+        return max ;
     }
 }
