@@ -149,6 +149,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0852-peak-index-in-a-mountain-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0853-car-fleet](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0853-car-fleet) |
 | [0860-lemonade-change](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0860-lemonade-change) |
+| [0861-score-after-flipping-matrix](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0861-score-after-flipping-matrix) |
 | [0867-transpose-matrix](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0867-transpose-matrix) |
 | [0873-length-of-longest-fibonacci-subsequence](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0873-length-of-longest-fibonacci-subsequence) |
 | [0875-koko-eating-bananas](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0875-koko-eating-bananas) |
@@ -1083,6 +1084,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0672-bulb-switcher-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0672-bulb-switcher-ii) |
 | [0693-binary-number-with-alternating-bits](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0693-binary-number-with-alternating-bits) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
+| [0861-score-after-flipping-matrix](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0861-score-after-flipping-matrix) |
 | [0868-binary-gap](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0868-binary-gap) |
 | [0898-bitwise-ors-of-subarrays](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0898-bitwise-ors-of-subarrays) |
 | [1009-complement-of-base-10-integer](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1009-complement-of-base-10-integer) |
@@ -1456,6 +1458,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0769-max-chunks-to-make-sorted](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0769-max-chunks-to-make-sorted) |
 | [0826-most-profit-assigning-work](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0826-most-profit-assigning-work) |
 | [0860-lemonade-change](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0860-lemonade-change) |
+| [0861-score-after-flipping-matrix](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0861-score-after-flipping-matrix) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [0948-bag-of-tokens](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0948-bag-of-tokens) |
@@ -2204,6 +2207,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0695-max-area-of-island](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0695-max-area-of-island) |
 | [0766-toeplitz-matrix](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0766-toeplitz-matrix) |
 | [0840-magic-squares-in-grid](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0840-magic-squares-in-grid) |
+| [0861-score-after-flipping-matrix](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0861-score-after-flipping-matrix) |
 | [0867-transpose-matrix](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0867-transpose-matrix) |
 | [0883-projection-area-of-3d-shapes](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0883-projection-area-of-3d-shapes) |
 | [1020-number-of-enclaves](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1020-number-of-enclaves) |
