@@ -1,20 +1,44 @@
 class Solution {
     public String reverseParentheses(String s) {
-        Stack<StringBuilder> stack = new Stack<>();
+        
+        int n = s.length() ;
 
-        stack.push(new StringBuilder());
+        int [] pair = new int [n];
 
-        for(char c : s.toCharArray()){
+        Deque<Integer> list = new ArrayDeque<>() ;
+
+        for(int i = 0 ; i < n ; i++){
+
+            char c = s.charAt(i);
+
             if(c == '('){
-                stack.push(new StringBuilder());
+
+                list.push(i);
             }else if( c == ')'){
-                StringBuilder res = stack.pop().reverse();
-                stack.peek().append(res);
-            }else{
-                stack.peek().append(c);
+
+                int idx = list.pop();
+                pair[idx] = i ;
+                pair[i] = idx ;
             }
         }
-        Collections.reverse(stack);
-        return stack.pop().toString();
+
+        StringBuilder res = new StringBuilder() ;
+
+        int dirc = 1 ;
+
+        for(int i = 0 ; i < n ; i += dirc){
+
+            char c = s.charAt(i) ;
+
+            if(c == '(' || c == ')'){
+
+                i = pair[i] ;
+                dirc = -dirc;
+            }else{
+
+                res.append(c);
+            }
+        }
+        return res.toString();
     }
 }
