@@ -917,6 +917,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0539-minimum-time-difference](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0539-minimum-time-difference) |
 | [0628-maximum-product-of-three-numbers](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0628-maximum-product-of-three-numbers) |
 | [0650-2-keys-keyboard](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0650-2-keys-keyboard) |
+| [0672-bulb-switcher-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0672-bulb-switcher-ii) |
 | [0728-self-dividing-numbers](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0728-self-dividing-numbers) |
 | [0738-monotone-increasing-digits](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0738-monotone-increasing-digits) |
 | [0754-reach-a-number](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0754-reach-a-number) |
@@ -1077,6 +1078,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0476-number-complement](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0476-number-complement) |
 | [0526-beautiful-arrangement](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0526-beautiful-arrangement) |
 | [0645-set-mismatch](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0672-bulb-switcher-ii) |
 | [0693-binary-number-with-alternating-bits](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0693-binary-number-with-alternating-bits) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0868-binary-gap](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0868-binary-gap) |
@@ -1212,6 +1214,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0652-find-duplicate-subtrees](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0652-find-duplicate-subtrees) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0671-second-minimum-node-in-a-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0695-max-area-of-island) |
 | [0814-binary-tree-pruning](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0814-binary-tree-pruning) |
 | [0872-leaf-similar-trees](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0872-leaf-similar-trees) |
@@ -1255,6 +1258,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0617-merge-two-binary-trees](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0617-merge-two-binary-trees) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0672-bulb-switcher-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0695-max-area-of-island) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0965-univalued-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0965-univalued-binary-tree) |
