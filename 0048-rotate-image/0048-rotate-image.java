@@ -3,15 +3,31 @@ class Solution {
         
         int n = matrix.length ;
 
-        for(int i = 0 ; i < (n + 1 ) / 2 ; i++){
-            for(int j = 0 ; j < n /   2; j++){
+        for(int i = 0 ; i < n - 1  ; i++){
+            for(int j = i + 1  ; j < n ; j++){
 
-                int temp = matrix[n - 1 - j][i];
-                matrix[n-1- j][i] = matrix[n-i-1][n-1-j];
-                 matrix[n-i-1][n-1-j] = matrix[j][n-i-1];
-                 matrix[j][n-i-1] = matrix[i][j];
-                 matrix[i][j] = temp ;
+               int temp = matrix[i][j];
+               matrix[i][j] = matrix[j][i];
+               matrix[j][i]  = temp ;
             }
+        }
+        for(int i = 0 ; i < n ; i++){
+
+            rev(matrix[i]) ;
+        }
+    }
+    private void rev(int [] row ){
+
+        int i = 0 ;
+        int j = row.length - 1 ;
+
+        while(i < j ){
+
+            int temp = row[i];
+            row[i] = row[j];
+            row[j] = temp;
+            i++;
+            j--;
         }
     }
 }
