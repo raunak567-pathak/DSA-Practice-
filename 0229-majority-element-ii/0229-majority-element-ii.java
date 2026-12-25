@@ -16,6 +16,7 @@ class Solution {
 
                 list.add(mp.getKey()) ;
             }
+            if(list.size() == 2)break;
         }
         return list ;
     }
