@@ -1,25 +1,33 @@
 class Solution {
     public String processStr(String s) {
-        StringBuilder result = new StringBuilder();
         
-        for (char c : s.toCharArray()) {
-            if (Character.isLowerCase(c)) {
-                result.append(c);
-            } else if (c == '*') {
-                if (result.length() > 0) {
-                    result.setLength(result.length() - 1);
+        StringBuilder res= new StringBuilder() ;
+
+        for(char c : s.toCharArray()){
+
+            if(Character.isLowerCase(c)){
+
+                res.append(c) ;
+            }else if(c == '*'){
+
+                if(res.length() > 0){
+
+                    res.setLength(res.length() - 1 );
                 }
-            } else if (c == '#') {
-                if (result.length() > 0) {
-                    result.append(result.toString());
+            }else if( c == '#'){
+
+                if(res.length() > 0){
+
+                    res.append(res.toString());
                 }
-            } else if (c == '%') {
-                if (result.length() > 0) {
-                    result.reverse();
+            }else if(c == '%'){
+
+                if(res.length() > 0){
+
+                    res.reverse();
                 }
             }
         }
-        
-        return result.toString();
+        return res.toString();
     }
 }
