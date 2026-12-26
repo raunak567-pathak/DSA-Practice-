@@ -1,26 +1,30 @@
 class Solution {
     public int minSteps(String s, String t) {
+        
         if(s.equals(t)){
+
             return 0 ;
         }
-        int  n = s.length();
 
-        int count = 0 ;
+        int [] count = new int [26] ;
 
-        int [] arr = new int [26];
+        int n = s.length() ;
 
         for(int i = 0 ; i < n ; i++){
-            arr[s.charAt(i) - 'a']++;
-            arr[t.charAt(i) - 'a']--;
-            
+
+            count[s.charAt(i) - 'a']++;
+            count[t.charAt(i) - 'a']--;
         }
 
-        for(int num : arr){
-            if(num > 0){
+        int ans = 0 ;
 
-                count += num ;
+        for(int val : count){
+
+            if(val > 0){
+
+                ans += val ;
             }
         }
-        return count;
+        return ans ;
     }
 }
