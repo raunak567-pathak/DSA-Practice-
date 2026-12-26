@@ -375,6 +375,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
+| [3396-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3396-minimum-number-of-operations-to-make-elements-in-array-distinct) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3434-maximum-frequency-after-subarray-operation](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3434-maximum-frequency-after-subarray-operation) |
 | [3467-transform-array-by-parity](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3467-transform-array-by-parity) |
@@ -559,6 +560,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3223-minimum-length-of-string-after-operations](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3223-minimum-length-of-string-after-operations) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
+| [3396-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3396-minimum-number-of-operations-to-make-elements-in-array-distinct) |
 | [3434-maximum-frequency-after-subarray-operation](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3434-maximum-frequency-after-subarray-operation) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3483-unique-3-digit-even-numbers) |
