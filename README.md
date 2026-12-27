@@ -183,6 +183,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [1020-number-of-enclaves](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1020-number-of-enclaves) |
 | [1023-camelcase-matching](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1023-camelcase-matching) |
 | [1027-longest-arithmetic-subsequence](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1027-longest-arithmetic-subsequence) |
+| [1029-two-city-scheduling](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1029-two-city-scheduling) |
 | [1046-last-stone-weight](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1046-last-stone-weight) |
 | [1048-longest-string-chain](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1048-longest-string-chain) |
 | [1051-height-checker](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1051-height-checker) |
@@ -1479,6 +1480,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0976-largest-perimeter-triangle](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0976-largest-perimeter-triangle) |
 | [0984-string-without-aaa-or-bbb](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0984-string-without-aaa-or-bbb) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1005-maximize-sum-of-array-after-k-negations) |
+| [1029-two-city-scheduling](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1029-two-city-scheduling) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1130-minimum-cost-tree-from-leaf-values](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1130-minimum-cost-tree-from-leaf-values) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
@@ -1727,6 +1729,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0976-largest-perimeter-triangle](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0976-largest-perimeter-triangle) |
 | [0977-squares-of-a-sorted-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0977-squares-of-a-sorted-array) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1005-maximize-sum-of-array-after-k-negations) |
+| [1029-two-city-scheduling](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1029-two-city-scheduling) |
 | [1048-longest-string-chain](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1048-longest-string-chain) |
 | [1051-height-checker](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1051-height-checker) |
 | [1200-minimum-absolute-difference](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1200-minimum-absolute-difference) |
@@ -2560,4 +2563,12 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 |  |
 | ------- |
 | [0382-linked-list-random-node](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0382-linked-list-random-node) |
+## Hungarian Algorithm
+|  |
+| ------- |
+| [1029-two-city-scheduling](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1029-two-city-scheduling) |
+## Successive Shortest Path Algorithm
+|  |
+| ------- |
+| [1029-two-city-scheduling](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1029-two-city-scheduling) |
 <!---LeetCode Topics End-->
