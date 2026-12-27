@@ -14,27 +14,37 @@
  * }
  */
 class Solution {
-    List<TreeNode> list = new ArrayList<>();
-    Map<String , Integer> map = new HashMap<>();
+
+    List<TreeNode> list = new ArrayList<>() ;
+
+    Map<String,Integer> map = new HashMap<>() ;
     public List<TreeNode> findDuplicateSubtrees(TreeNode root) {
-        helper(root );
+        
+        helper(root ) ;
+
         return list ;
     }
-    String helper(TreeNode root){
-        if(root == null){
-            return "N";
 
+    String helper(TreeNode root){
+
+        if(root == null){
+
+            return "N" ;
         }
 
-        String left = helper(root.left);
-        String right = helper(root.right);
+        String left = helper(root.left) ;
+        String right = helper(root.right) ;
 
-        String curr = root.val + "," + left + "," + right;
 
-        map.put(curr , map.getOrDefault(curr  , 0 ) + 1);
+        String curr = root.val + "," + left + "," + right ;
 
-        if(map.get(curr) == 2)
-        list.add(root);
+
+        map.put(curr , map.getOrDefault(curr , 0 ) + 1 ) ;
+
+        if(map.get(curr ) == 2)
+
+            list.add(root);
+
             return curr ;
     }
 }
