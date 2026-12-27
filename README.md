@@ -147,6 +147,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0826-most-profit-assigning-work](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0826-most-profit-assigning-work) |
 | [0840-magic-squares-in-grid](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0840-magic-squares-in-grid) |
 | [0845-longest-mountain-in-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0845-longest-mountain-in-array) |
+| [0846-hand-of-straights](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0846-hand-of-straights) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0853-car-fleet](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0853-car-fleet) |
 | [0860-lemonade-change](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0860-lemonade-change) |
@@ -469,6 +470,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0792-number-of-matching-subsequences](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0792-number-of-matching-subsequences) |
 | [0817-linked-list-components](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0817-linked-list-components) |
 | [0840-magic-squares-in-grid](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0840-magic-squares-in-grid) |
+| [0846-hand-of-straights](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0846-hand-of-straights) |
 | [0873-length-of-longest-fibonacci-subsequence](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0873-length-of-longest-fibonacci-subsequence) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0904-fruit-into-baskets](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0904-fruit-into-baskets) |
@@ -1481,6 +1483,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0738-monotone-increasing-digits](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0738-monotone-increasing-digits) |
 | [0769-max-chunks-to-make-sorted](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0769-max-chunks-to-make-sorted) |
 | [0826-most-profit-assigning-work](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0826-most-profit-assigning-work) |
+| [0846-hand-of-straights](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0846-hand-of-straights) |
 | [0860-lemonade-change](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0860-lemonade-change) |
 | [0861-score-after-flipping-matrix](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0861-score-after-flipping-matrix) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -1730,6 +1733,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0792-number-of-matching-subsequences](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0792-number-of-matching-subsequences) |
 | [0825-friends-of-appropriate-ages](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0825-friends-of-appropriate-ages) |
 | [0826-most-profit-assigning-work](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0826-most-profit-assigning-work) |
+| [0846-hand-of-straights](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0846-hand-of-straights) |
 | [0853-car-fleet](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0853-car-fleet) |
 | [0905-sort-array-by-parity](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0912-sort-an-array) |
