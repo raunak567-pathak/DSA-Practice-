@@ -202,6 +202,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [1262-greatest-sum-divisible-by-three](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1262-greatest-sum-divisible-by-three) |
 | [1266-minimum-time-visiting-all-points](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1266-minimum-time-visiting-all-points) |
 | [1267-count-servers-that-communicate](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1267-count-servers-that-communicate) |
+| [1287-element-appearing-more-than-25-in-sorted-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1287-element-appearing-more-than-25-in-sorted-array) |
 | [1288-remove-covered-intervals](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1288-remove-covered-intervals) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
