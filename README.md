@@ -877,6 +877,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [3760-maximum-substrings-with-distinct-start](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3798-largest-even-number](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3798-largest-even-number) |
 | [3803-count-residue-prefixes](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3803-count-residue-prefixes) |
+| [3894-traffic-signal-color](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3894-traffic-signal-color) |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3968-maximum-manhattan-distance-after-all-moves) |
 ## Math
 |  |
@@ -1032,6 +1033,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [3857-minimum-cost-to-split-into-ones](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3857-minimum-cost-to-split-into-ones) |
 | [3870-count-commas-in-range](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3871-count-commas-in-range-ii) |
+| [3894-traffic-signal-color](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3894-traffic-signal-color) |
 | [3959-check-good-integer](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3959-check-good-integer) |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3968-maximum-manhattan-distance-after-all-moves) |
 ## Number Theory
@@ -2043,6 +2045,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [3612-process-string-with-special-operations-i](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3612-process-string-with-special-operations-i) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3894-traffic-signal-color) |
 | [3959-check-good-integer](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/3959-check-good-integer) |
 ## Quicksort
 |  |
