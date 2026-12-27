@@ -98,6 +98,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0494-target-sum](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0503-next-greater-element-ii) |
+| [0522-longest-uncommon-subsequence-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0522-longest-uncommon-subsequence-ii) |
 | [0523-continuous-subarray-sum](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0523-continuous-subarray-sum) |
 | [0524-longest-word-in-dictionary-through-deleting](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0524-longest-word-in-dictionary-through-deleting) |
 | [0525-contiguous-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0525-contiguous-array) |
@@ -449,6 +450,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0451-sort-characters-by-frequency](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0451-sort-characters-by-frequency) |
 | [0454-4sum-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0454-4sum-ii) |
 | [0496-next-greater-element-i](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0496-next-greater-element-i) |
+| [0522-longest-uncommon-subsequence-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0522-longest-uncommon-subsequence-ii) |
 | [0523-continuous-subarray-sum](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0525-contiguous-array) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0532-k-diff-pairs-in-an-array) |
@@ -624,6 +626,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0443-string-compression](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0443-string-compression) |
 | [0455-assign-cookies](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0455-assign-cookies) |
 | [0475-heaters](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0475-heaters) |
+| [0522-longest-uncommon-subsequence-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0522-longest-uncommon-subsequence-ii) |
 | [0524-longest-word-in-dictionary-through-deleting](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0524-longest-word-in-dictionary-through-deleting) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0541-reverse-string-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0541-reverse-string-ii) |
@@ -733,6 +736,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0516-longest-palindromic-subsequence](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0516-longest-palindromic-subsequence) |
 | [0520-detect-capital](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0520-detect-capital) |
 | [0521-longest-uncommon-subsequence-i](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0521-longest-uncommon-subsequence-i) |
+| [0522-longest-uncommon-subsequence-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0522-longest-uncommon-subsequence-ii) |
 | [0524-longest-word-in-dictionary-through-deleting](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0524-longest-word-in-dictionary-through-deleting) |
 | [0539-minimum-time-difference](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0539-minimum-time-difference) |
 | [0541-reverse-string-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0541-reverse-string-ii) |
@@ -1708,6 +1712,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0455-assign-cookies](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0475-heaters](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0475-heaters) |
+| [0522-longest-uncommon-subsequence-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0522-longest-uncommon-subsequence-ii) |
 | [0524-longest-word-in-dictionary-through-deleting](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0524-longest-word-in-dictionary-through-deleting) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0539-minimum-time-difference](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0539-minimum-time-difference) |
