@@ -1160,6 +1160,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0111-minimum-depth-of-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0113-path-sum-ii) |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0145-binary-tree-postorder-traversal) |
@@ -1218,6 +1219,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0111-minimum-depth-of-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0113-path-sum-ii) |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0130-surrounded-regions](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0130-surrounded-regions) |
 | [0144-binary-tree-preorder-traversal](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0144-binary-tree-preorder-traversal) |
@@ -1278,6 +1280,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0112-path-sum) |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0130-surrounded-regions](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0226-invert-binary-tree) |
@@ -1322,6 +1325,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0111-minimum-depth-of-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0113-path-sum-ii) |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0145-binary-tree-postorder-traversal) |
@@ -1376,6 +1380,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0086-partition-list](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0086-partition-list) |
 | [0092-reverse-linked-list-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0092-reverse-linked-list-ii) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0138-copy-list-with-random-pointer](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0138-copy-list-with-random-pointer) |
 | [0142-linked-list-cycle-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0142-linked-list-cycle-ii) |
 | [0147-insertion-sort-list](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0147-insertion-sort-list) |
