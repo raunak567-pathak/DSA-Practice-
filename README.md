@@ -430,6 +430,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0049-group-anagrams](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0128-longest-consecutive-sequence) |
+| [0133-clone-graph](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0133-clone-graph) |
 | [0138-copy-list-with-random-pointer](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0138-copy-list-with-random-pointer) |
 | [0142-linked-list-cycle-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0160-intersection-of-two-linked-lists) |
@@ -1232,6 +1233,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0130-surrounded-regions](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0130-surrounded-regions) |
+| [0133-clone-graph](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0133-clone-graph) |
 | [0144-binary-tree-preorder-traversal](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0145-binary-tree-postorder-traversal) |
 | [0200-number-of-islands](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0200-number-of-islands) |
@@ -1293,6 +1295,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0130-surrounded-regions](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0130-surrounded-regions) |
+| [0133-clone-graph](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0133-clone-graph) |
 | [0200-number-of-islands](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0226-invert-binary-tree) |
 | [0279-perfect-squares](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0279-perfect-squares) |
@@ -2448,6 +2451,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 ## Graph Theory
 |  |
 | ------- |
+| [0133-clone-graph](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0133-clone-graph) |
 | [0547-number-of-provinces](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0547-number-of-provinces) |
 | [0997-find-the-town-judge](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0997-find-the-town-judge) |
 | [1971-find-if-path-exists-in-graph](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1971-find-if-path-exists-in-graph) |
