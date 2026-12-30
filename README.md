@@ -168,6 +168,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0941-valid-mountain-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0941-valid-mountain-array) |
 | [0944-delete-columns-to-make-sorted](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0944-delete-columns-to-make-sorted) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0945-minimum-increment-to-make-array-unique) |
+| [0946-validate-stack-sequences](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0946-validate-stack-sequences) |
 | [0948-bag-of-tokens](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0948-bag-of-tokens) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0950-reveal-cards-in-increasing-order) |
 | [0955-delete-columns-to-make-sorted-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0955-delete-columns-to-make-sorted-ii) |
@@ -1442,6 +1443,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0853-car-fleet](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0853-car-fleet) |
 | [0856-score-of-parentheses](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [0946-validate-stack-sequences](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0946-validate-stack-sequences) |
 | [1019-next-greater-node-in-linked-list](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1019-next-greater-node-in-linked-list) |
 | [1021-remove-outermost-parentheses](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -2042,6 +2044,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0735-asteroid-collision](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0844-backspace-string-compare) |
 | [0867-transpose-matrix](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0867-transpose-matrix) |
+| [0946-validate-stack-sequences](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0946-validate-stack-sequences) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1041-robot-bounded-in-circle](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1041-robot-bounded-in-circle) |
 | [1260-shift-2d-grid](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1260-shift-2d-grid) |
