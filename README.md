@@ -245,6 +245,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [1550-three-consecutive-odds](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1550-three-consecutive-odds) |
 | [1572-matrix-diagonal-sum](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1572-matrix-diagonal-sum) |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
+| [1582-special-positions-in-a-binary-matrix](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1582-special-positions-in-a-binary-matrix) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1590-make-sum-divisible-by-p](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1590-make-sum-divisible-by-p) |
 | [1598-crawler-log-folder](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1598-crawler-log-folder) |
@@ -2282,6 +2283,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [1267-count-servers-that-communicate](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1267-count-servers-that-communicate) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1572-matrix-diagonal-sum) |
+| [1582-special-positions-in-a-binary-matrix](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1582-special-positions-in-a-binary-matrix) |
 | [1605-find-valid-matrix-given-row-and-column-sums](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1605-find-valid-matrix-given-row-and-column-sums) |
 | [1861-rotating-the-box](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1861-rotating-the-box) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
