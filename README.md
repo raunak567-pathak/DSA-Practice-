@@ -84,6 +84,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0396-rotate-function](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0396-rotate-function) |
 | [0413-arithmetic-slices](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0413-arithmetic-slices) |
 | [0414-third-maximum-number](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0414-third-maximum-number) |
+| [0435-non-overlapping-intervals](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0435-non-overlapping-intervals) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
@@ -1491,6 +1492,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0376-wiggle-subsequence](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0376-wiggle-subsequence) |
 | [0402-remove-k-digits](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0409-longest-palindrome) |
+| [0435-non-overlapping-intervals](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0561-array-partition) |
@@ -1729,6 +1731,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0389-find-the-difference](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0414-third-maximum-number) |
+| [0435-non-overlapping-intervals](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0435-non-overlapping-intervals) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0451-sort-characters-by-frequency) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
@@ -1885,6 +1888,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0392-is-subsequence](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0392-is-subsequence) |
 | [0396-rotate-function](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0396-rotate-function) |
 | [0413-arithmetic-slices](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0413-arithmetic-slices) |
+| [0435-non-overlapping-intervals](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0435-non-overlapping-intervals) |
 | [0494-target-sum](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0509-fibonacci-number) |
 | [0516-longest-palindromic-subsequence](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0516-longest-palindromic-subsequence) |
