@@ -4,21 +4,20 @@ class Solution {
 
         int total = 1 << nums.length ;
 
-        List<List<Integer>> list = new ArrayList<>(total) ;
+        List<List<Integer>> list = new ArrayList<>(total);
 
-        list.add(new ArrayList<>()) ;
+        for(int i = 0 ; i < total  ; i++){
 
-        for(int i = 0 ; i < nums.length ; i++){
+            List<Integer> res = new ArrayList<>() ;
 
-            int curr = list.size() ;
+            for(int j = 0 ; j < nums.length ; j++){
 
-            for(int j = 0 ; j < curr ; j++){
+                if( ( i & ( 1 << j)  ) != 0  ){
 
-                List<Integer> res = new ArrayList<>(list.get(j)) ;
-
-                res.add(nums[i]);
-                list.add(res) ;
+                    res.add(nums[j]);
+                }
             }
+            list.add(res);
         }
         return list ;
     }
