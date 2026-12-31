@@ -4,15 +4,15 @@ class Solution {
        for(int num : nums) {
         xor ^= num;
        }
-       int lowest = xor &(xor - 1);
-       int [] result = new int[2];
+       int lowest = xor &(-xor);
+     int a = 0 ,b = 0 ;
        for(int num : nums){
         if((lowest & num) == 0){
-            result[0] ^= num;
+             a ^= num;
         }else{
-            result[1] ^= num;
+            b ^= num;
         }
        }
-       return result;
+       return new int [] { a , b };
     }
 }
