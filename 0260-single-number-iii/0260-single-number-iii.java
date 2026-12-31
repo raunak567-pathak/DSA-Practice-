@@ -1,16 +1,18 @@
 class Solution {
     public int[] singleNumber(int[] nums) {
-        int []arr = new int[2];
-        int idx = 0;
-        HashMap<Integer,Integer> map = new HashMap<>();
-        for(int i = 0 ; i < nums.length;i++){
-            map.put(nums[i] , map.getOrDefault(nums[i] , 0) + 1);
+       int xor = 0;
+       for(int num : nums) {
+        xor ^= num;
+       }
+       int lowest = xor &(xor - 1);
+       int [] result = new int[2];
+       for(int num : nums){
+        if((lowest & num) == 0){
+            result[0] ^= num;
+        }else{
+            result[1] ^= num;
         }
-        for(Map.Entry<Integer,Integer> mp : map.entrySet()){
-            if(mp.getValue() == 1){
-                arr[idx++] = mp.getKey();
-            }
-        }
-        return arr;
+       }
+       return result;
     }
 }
