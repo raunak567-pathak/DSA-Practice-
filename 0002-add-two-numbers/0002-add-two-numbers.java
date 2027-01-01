@@ -32,8 +32,15 @@ class Solution {
                 l2 = l2.next ;
             }
 
-            carry = sum / 10;
-            curr.next = new ListNode(sum % 10);
+            if (sum >= 10) {
+                carry = 1;
+                sum -= 10;
+            } else {
+                carry = 0;
+            }
+
+            curr.next = new ListNode(sum) ;
+
             curr = curr.next ;
         }
         return dummy.next ;
