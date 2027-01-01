@@ -45,6 +45,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0134-gas-station](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0134-gas-station) |
 | [0136-single-number](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0137-single-number-ii) |
+| [0139-word-break](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0139-word-break) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0162-find-peak-element) |
@@ -438,6 +439,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0128-longest-consecutive-sequence](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0133-clone-graph) |
 | [0138-copy-list-with-random-pointer](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0138-copy-list-with-random-pointer) |
+| [0139-word-break](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0139-word-break) |
 | [0142-linked-list-cycle-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0169-majority-element) |
@@ -722,6 +724,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0091-decode-ways](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0091-decode-ways) |
 | [0125-valid-palindrome](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0131-palindrome-partitioning) |
+| [0139-word-break](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0139-word-break) |
 | [0151-reverse-words-in-a-string](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0151-reverse-words-in-a-string) |
 | [0168-excel-sheet-column-title](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0171-excel-sheet-column-number) |
@@ -1903,6 +1906,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0131-palindrome-partitioning](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0131-palindrome-partitioning) |
+| [0139-word-break](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0198-house-robber) |
 | [0221-maximal-square](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0221-maximal-square) |
 | [0279-perfect-squares](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0279-perfect-squares) |
@@ -2391,6 +2395,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 ## Trie
 |  |
 | ------- |
+| [0139-word-break](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0139-word-break) |
 | [0386-lexicographical-numbers](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0386-lexicographical-numbers) |
 | [0648-replace-words](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0648-replace-words) |
 | [0692-top-k-frequent-words](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0692-top-k-frequent-words) |
@@ -2552,6 +2557,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 ## Memoization
 |  |
 | ------- |
+| [0139-word-break](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0139-word-break) |
 | [0509-fibonacci-number](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1137-n-th-tribonacci-number) |
 ## Union-Find
@@ -2655,4 +2661,8 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 |  |
 | ------- |
 | [1029-two-city-scheduling](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/1029-two-city-scheduling) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
