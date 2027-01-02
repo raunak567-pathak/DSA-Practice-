@@ -5,7 +5,7 @@ class Solution {
 
         int n = potions.length ;
 
-        int [] res = new int [m];
+        int [] res = new int [m ];
 
         Arrays.sort(potions);
 
