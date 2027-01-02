@@ -9,6 +9,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 | [0001-two-sum](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0027-remove-element) |
@@ -616,6 +617,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0027-remove-element) |
@@ -1738,6 +1740,7 @@ A well-structured repository of Data Structures and Algorithms solutions in Java
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/raunak567-pathak/DSA-Practice-/tree/master/0075-sort-colors) |
